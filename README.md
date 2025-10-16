@@ -90,6 +90,6 @@ Contributions are what make the open-source community such an amazing place to l
 
 ## Contact
 
-Abhishek Kumar - [GitHub]()
+Abhishek Kumar - [GitHub](https://github.com/Abhishek-web-git)
 
 Project Link: [https://github.com/Abhishek-web-git/Job-Portal](https://github.com/Abhishek-web-git/Job-Portal)
